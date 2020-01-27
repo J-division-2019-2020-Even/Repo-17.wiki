@@ -1,13 +1,56 @@
 # **Need Statement**: 
 Make a portable game machine for all age groups having three difficulty levels and should be fun-oriented.
 
-## **Introduction**: 
-The need statement requires a game machine that is fun-oriented, thus the game should be very interactive and attractive simultaneously. things that the machine should possess:
-* actuators
-* sensors
-* programming
+# **Introduction**: 
+Games teach children patience, social interaction, negotiation, strategy, how to win and lose gracefully, mental stimulation, mental and physical confidence that keep us healthy. Games attract us because they are fun! Children learn about goals and the steps necessary to win a game.
 
-Types of games in malls:
+The need statement requires a game machine that is fun-oriented, thus the game should be very interactive and attractive simultaneously. Things that the machine should possess:
+1. actuators
+2. sensors
+3. programming
+
+### Types of games in malls:
 * air hockey
-![](https://in.bmscdn.com/nmcms/media-base-mastiii-zone-gt-central-mall-2019-2-15-t-13-37-1.jpeg)
+
+![](https://image.smythstoys.com/original/desktop/159132.jpg)
+* Shooting game![](https://upload.wikimedia.org/wikipedia/commons/7/79/Light_gun_survival_horror_arcade_game.jpg)
+*Claw machine 
+
+![](https://images-na.ssl-images-amazon.com/images/I/71KOSdkEcsL._SY606_.jpg)
+
+* our inspiration
+
+![](https://images.mid-day.com/images/2018/sep/14K181242_d.jpg)
+
+## Objectives of the game machine:
+1. It should be portable.
+2. It should be usable by all age groups.
+3. QR code scanner should be installed.
+4. It should be attractive.
+5. It should be fun oriented.
+
+## Constrains of the game machine: 
+Constraints
+1. The budget of the machine is Rs.3000.
+2. Time limitations is 3 months.
+3. It should work for 3 hours.
+4. One person at a time can play it.
+5. It should cater 100 users per day.
+
+## Functions of the game machine: 
+1.Rotate at constant speed.
+2.Function of ceiling mount is to support the whole structure.
+3.sensing the touch.
+4.Touching pads should illuminate according to the program.
+5.Sound indication for every successful touch.
+6.Count the number of touches.
+7.Decrease the time allowed for touching the illuminated pads.
+8.Speed of the changing lights increases in level 2 and increases again in level
+3.
+9.Switch to next level if number of successful touches is greater than or equal
+to a certain number.
+
+## FUNCTION TREE
+
+
 
