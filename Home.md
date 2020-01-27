@@ -53,6 +53,17 @@ Constraints
 to a certain number.
 
 ## FUNCTION TREE
+![](https://github.com/J-division-2019-2020-Even/Repo-17/blob/master/FUCTION%20TREE.png)
 
 ## MORPHOLOGICAL TABLE
 FUNCTIONS|MEANS-1|MEANS-2|MEANS-3
+---------|-------|-------|-------
+Rotate at constant speed|motor|mount it on fan|regulator
+ceiling mount for support|pvc|suction cups| -
+illumination|led|incandescent bulbs| -
+sound ind.|speaker| - | -
+count no. of touches|program|manually|-
+varying speed of changing lights|program|manually|-
+
+## CONCEPTS with which the game machine could be built
+CONCEPT-1
