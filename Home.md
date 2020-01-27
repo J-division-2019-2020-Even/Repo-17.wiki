@@ -37,18 +37,17 @@ Constraints
 2. Time limitations is 3 months.
 3. It should work for 3 hours.
 4. One person at a time can play it.
-5. It should cater 100 users per day.
+5. It should cater to 100 users per day.
 
 ## Functions of the game machine: 
-1.Rotate at constant speed.
-2.Function of ceiling mount is to support the whole structure.
+1. Rotate at a constant speed.
+2. The function of ceiling mount is to support the whole structure.
 3.sensing the touch.
 4.Touching pads should illuminate according to the program.
 5.Sound indication for every successful touch.
 6.Count the number of touches.
 7.Decrease the time allowed for touching the illuminated pads.
 8.Speed of the changing lights increases in level 2 and increases again in level
-3.
 9.Switch to next level if number of successful touches is greater than or equal
 to a certain number.
 
@@ -73,3 +72,11 @@ CONCEPT-2
 CONCEPT-3
 ![](https://github.com/J-division-2019-2020-Even/Repo-17/blob/master/IMG-20200127-WA0006.jpg)
 CONCEPT-4
+![](https://github.com/J-division-2019-2020-Even/Repo-17/blob/master/IMG-20200127-WA0007.jpg)
+
+## Links 
+[making a touch sensor](https://www.youtube.com/watch?v=hlgIDz4ie1M )
+
+[dc motor working](https://www.youtube.com/watch?v=LAtPHANEfQo)
+
+[suction cups](https://www.youtube.com/watch?v=BPF7uI2rujY)
