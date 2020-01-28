@@ -11,8 +11,7 @@ The need statement requires a game machine that is fun-oriented, thus the game s
 
 ### Types of games in malls:
 * air hockey
-![](C:\Users\Siddharth\Desktop\FUNCTION TREE)
-***
+
 
 ![](https://image.smythstoys.com/original/desktop/159132.jpg)
 * Shooting game![](https://upload.wikimedia.org/wikipedia/commons/7/79/Light_gun_survival_horror_arcade_game.jpg)
