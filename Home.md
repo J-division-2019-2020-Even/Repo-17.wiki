@@ -10,19 +10,10 @@ The need statement requires a game machine that is fun-oriented, thus the game s
 3. programming
 
 ### Types of games in malls:
-* air hockey
+air hockey |Shooting game|Claw machine|our inspiration
+-----------|-------------|------------|---------------
 
-
-![](https://image.smythstoys.com/original/desktop/159132.jpg)
-* Shooting game![](https://upload.wikimedia.org/wikipedia/commons/7/79/Light_gun_survival_horror_arcade_game.jpg)
-*Claw machine 
-
-![](https://images-na.ssl-images-amazon.com/images/I/71KOSdkEcsL._SY606_.jpg)
-
-* our inspiration
-
-![](https://images.mid-day.com/images/2018/sep/14K181242_d.jpg)
-
+![](https://image.smythstoys.com/original/desktop/159132.jpg)|  ![](https://upload.wikimedia.org/wikipedia/commons/7/79/Light_gun_survival_horror_arcade_game.jpg)|![](https://images-na.ssl-images-amazon.com/images/I/71KOSdkEcsL._SY606_.jpg)|![](https://images.mid-day.com/images/2018/sep/14K181242_d.jpg)
 ## Objectives of the game machine:
 1. It should be portable.
 2. It should be usable by all age groups.
