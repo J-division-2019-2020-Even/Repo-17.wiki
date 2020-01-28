@@ -28,12 +28,11 @@ The need statement requires a game machine that is fun-oriented, thus the game s
 2. It should be usable by all age groups.
 3. QR code scanner should be installed.
 4. It should be attractive.
-5. It should be fun oriented.
+5. It should be fun-oriented.
 
-## Constrains of the game machine: 
-Constraints
+## Constraints of the game machine: 
 1. The budget of the machine is Rs.3000.
-2. Time limitations is 3 months.
+2. Time limitations are 3 months.
 3. It should work for 3 hours.
 4. One person at a time can play it.
 5. It should cater to 100 users per day.
@@ -42,12 +41,12 @@ Constraints
 1. Rotate at a constant speed.
 2. The function of ceiling mount is to support the whole structure.
 3.sensing the touch.
-4.Touching pads should illuminate according to the program.
+4. Touching pads should illuminate according to the program.
 5.Sound indication for every successful touch.
-6.Count the number of touches.
-7.Decrease the time allowed for touching the illuminated pads.
-8.Speed of the changing lights increases in level 2 and increases again in level
-9.Switch to next level if number of successful touches is greater than or equal
+6. Count the number of touches.
+7. Decrease the time allowed for touching the illuminated pads.
+8. Speed of the changing lights increases in level 2 and increases again in level
+9. Switch to the next level if a number of successful touches are greater than or equal
 to a certain number.
 
 ## FUNCTION TREE
