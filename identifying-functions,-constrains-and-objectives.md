@@ -1,6 +1,18 @@
+Brain Storming: conversation between the designer and the client.
 
-
-
+QUESTIONS|ANSWERS|CATEGORY
+---------|-------|--------
+What age group is the target?|All age groups|OBJECTIVE
+Is the game educational or fun-oriented?|Fun-orieted|OBJECTIVE
+Should it be portable?| Yes|OBJECTIVE
+What are the cost limitations?|Rs.2500-3000|CONSTRAINT
+What is the number of users at a time?| 1 User|CONSTRAINT
+What is the space available?|2ft*2ft*2ft|CONSTRAINT
+Do you require a scanner?|Yes|OBJECTIVE
+Are led required for illumination?|Yes|FUNCTION
+Are speakers required for sounD indication?|Yes|FUNCTION
+Time limitations|3 months|CONSTRAINT
+Amount of usage|At least 3 hours|CONSTRAINT
 
 ## Objectives of the game machine:
 1. It should be portable.
@@ -18,7 +30,7 @@
 
 ## Functions of the game machine: 
 1. Rotate at a constant speed.
-2. The function of ceiling mount is to support the whole structure.
+2. The function of the ceiling mount is to support the whole structure.
 3.sensing the touch.
 4. Touching pads should illuminate according to the program.
 5.Sound indication for every successful touch.
