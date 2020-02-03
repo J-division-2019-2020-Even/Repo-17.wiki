@@ -62,10 +62,3 @@ CONCEPT-3
 ![](https://github.com/J-division-2019-2020-Even/Repo-17/blob/master/WhatsApp%20Image%202020-02-03%20at%209.33.55%20PM.jpeg)
 CONCEPT-4
 ![](https://github.com/J-division-2019-2020-Even/Repo-17/blob/master/WhatsApp%20Image%202020-02-03%20at%2010.12.18%20PM.jpeg)
-
-## Links 
-[making a touch sensor](https://www.youtube.com/watch?v=hlgIDz4ie1M )
-
-[dc motor working](https://www.youtube.com/watch?v=LAtPHANEfQo)
-
-[suction cups](https://www.youtube.com/watch?v=BPF7uI2rujY)
