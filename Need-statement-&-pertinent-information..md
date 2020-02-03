@@ -54,3 +54,8 @@ https://en.wikipedia.org/wiki/Dance_pad
 https://en.wikipedia.org/wiki/Claw_crane
 
 ## Video references:
+* [making a touch sensor](https://www.youtube.com/watch?v=hlgIDz4ie1M )
+
+* [dc motor working](https://www.youtube.com/watch?v=LAtPHANEfQo)
+
+* [suction cups](https://www.youtube.com/watch?v=BPF7uI2rujY)
