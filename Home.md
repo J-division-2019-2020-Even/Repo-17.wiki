@@ -57,11 +57,11 @@ varying speed of changing lights|program|manually|-
 CONCEPT-1
 ![](https://github.com/J-division-2019-2020-Even/Repo-17/blob/master/IMG-20200127-WA0004.jpg)
 CONCEPT-2
-![](https://github.com/J-division-2019-2020-Even/Repo-17/blob/master/IMG-20200127-WA0005.jpg)
+
 CONCEPT-3
-![](https://github.com/J-division-2019-2020-Even/Repo-17/blob/master/IMG-20200127-WA0006.jpg)
+
 CONCEPT-4
-![](https://github.com/J-division-2019-2020-Even/Repo-17/blob/master/IMG-20200127-WA0007.jpg)
+
 
 ## Links 
 [making a touch sensor](https://www.youtube.com/watch?v=hlgIDz4ie1M )
