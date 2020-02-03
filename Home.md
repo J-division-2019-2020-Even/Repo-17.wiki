@@ -57,7 +57,7 @@ varying speed of changing lights|program|manually|-
 CONCEPT-1
 ![](https://github.com/J-division-2019-2020-Even/Repo-17/blob/master/IMG-20200127-WA0004.jpg)
 CONCEPT-2
-
+https://github.com/J-division-2019-2020-Even/Repo-17/blob/master/WhatsApp%20Image%202020-02-03%20at%209.34.10%20PM.jpeg
 CONCEPT-3
 
 CONCEPT-4
