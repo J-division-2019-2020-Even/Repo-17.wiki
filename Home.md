@@ -46,10 +46,10 @@ to a certain number.
 ## MORPHOLOGICAL TABLE
 FUNCTIONS|MEANS-1|MEANS-2|MEANS-3
 ---------|-------|-------|-------
-Rotate at constant speed|motor|mount it on fan|regulator
-ceiling mount for support|pvc|suction cups| -
-illumination|led|incandescent bulbs| -
-sound ind.|speaker| - | -
+Rotate at constant speed|DC motor|Servo motor|Stepper motor
+mounting for support|PVC|suction cups| wooden frame
+illumination|led|incandescent bulbs| inflorescence bulb
+sound ind.|speaker| headphone | -
 count no. of touches|program|manually|-
 varying speed of changing lights|program|manually|-
 
