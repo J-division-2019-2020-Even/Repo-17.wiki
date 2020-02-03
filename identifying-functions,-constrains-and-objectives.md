@@ -41,7 +41,7 @@ Amount of usage|At least 3 hours|CONSTRAINT
 to a certain number.
 
 ## FUNCTION TREE
-![](https://github.com/J-division-2019-2020-Even/Repo-17/blob/master/FUCTION%20TREE.png)
+![](https://github.com/J-division-2019-2020-Even/Repo-17/blob/master/new%20function%20tree.PNG)
 
 ## MORPHOLOGICAL TABLE
 FUNCTIONS|MEANS-1|MEANS-2|MEANS-3
